@@ -32,7 +32,7 @@ $(document).on('acf_duplicated_layout',function( event ){
 
 Fires on each duplicated field before the value are copied from the source field.
 
-See also: (Third Party Fields)[Third-Party-Fields]
+See also: [Third Party Fields](Third-Party-Fields)
 
 ### `acf_duplicated:<field_type>`
 
