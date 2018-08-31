@@ -2,7 +2,7 @@ Hi There!
 
 Contents:
 
-1. [Supported ACF Fields](Supported_Fields)
-1. [Third Party Fields](Third_Party_Fields)
-    - [Table Field](Table_Field)
-    - [OpenStreetMap Field](OpenStreetMap_Field)
+1. [Supported ACF Fields](Supported-Fields)
+1. [Third Party Fields](Third-Party-Fields)
+    - [Table Field](Table-Field)
+    - [OpenStreetMap Field](OpenStreetMap-Field)
