@@ -1,6 +1,3 @@
-Fields Tested and verified so far
----------------------------------
-
 | Field            | Status        |
 |------------------|---------------|
 | **Basic**        |               |
