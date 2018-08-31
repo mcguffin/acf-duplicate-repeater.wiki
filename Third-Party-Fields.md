@@ -39,6 +39,7 @@ $(document).on('acf_duplicate:table', function(e){
 ### WordPress Integration
 
 ```php
+<?php
 add_action( 'admin_enqueue_scripts', function() {
 
     $scpt = <<<'EOD'
@@ -58,4 +59,5 @@ EOD;
 	wp_add_inline_script( 'acf-repeater-duplicate-admin', $scpt );
 
 });
+?>
 ```
