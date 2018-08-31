@@ -12,6 +12,7 @@ $(document).on('acf_duplicated_row',function(e){
 
     // do something ...
 });
+```
 
 ### `acf_duplicated_layout`
 
@@ -25,6 +26,7 @@ $(document).on('acf_duplicated_layout',function( event ){
 
     // do something ...
 });
+```
 
 ### `acf_duplicate:<field_type>`
 
