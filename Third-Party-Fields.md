@@ -56,7 +56,7 @@ add_action( 'admin_enqueue_scripts', function() {
 })(jQuery);
 EOD;
 
-	wp_add_inline_script( 'acf-repeater-duplicate-admin', $scpt );
+    wp_add_inline_script( 'acf-repeater-duplicate-admin', $scpt );
 
 });
 ?>
